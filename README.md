@@ -13,7 +13,7 @@ Nice-School s'en occupe.
 - Emploi du temps et devoirs.
 - Ressources gratuites pour atteindre votre objectif de Moyenne Général !
 
--- Construit avec Vue et Astro pour le Website (vitrine)
+-- Construit avec Vue
 
 ## Documentation :
 
