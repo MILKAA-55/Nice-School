@@ -1,3 +1,3 @@
+from fastapi import APIRouter
 
-def auth():
-    print("auth")
+router = APIRouter()
